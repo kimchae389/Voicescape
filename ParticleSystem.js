@@ -5,7 +5,13 @@ class ParticleSystem {
     }
 
     addParticle() {
-        this.particles.push(new Particle(this.origin));
+        this.particles.push(new Particle(this.origin, direction));
+    }
+
+    applyForce(force){
+        for (let p of this.particles){
+            p.applyForce(force);
+        }
     }
 
     run() {

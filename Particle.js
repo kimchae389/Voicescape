@@ -1,9 +1,14 @@
 class Particle {
-    constructor(position) {
+    constructor(position,direction) {
         this.acceleration = createVector(0, 0.05);
         this.velocity = createVector(random(-1, 1), random(-1, 0));
         this.position = position.copy();
         this.lifespan = 255;
+        this.size = random(3,8);
+    }
+
+    applyForce(force){
+        this.acceleration.add(force);
     }
 
     run() {
@@ -14,14 +19,15 @@ class Particle {
     update() {
         this.velocity.add(this.acceleration);
         this.position.add(this.velocity);
+
+        this.acceleration.mult(0);
         this.lifespan -= 2;
     }
 
     display() {
-        stroke(200, this.lifespan);
-        strokeWeight(2);
+        noStroke();
         fill(127, this.lifespan);
-        ellipse(this.position.x, this.position.y, 12, 12);
+        ellipse(this.position.x, this.position.y, this.size);
     }
 
     isDead() {
