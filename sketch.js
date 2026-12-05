@@ -11,6 +11,7 @@ function setup() {
         facePosition.x + 60,
         facePosition.y + 8
   );
+  
   systems.push(new ParticleSystem(mouthPosition));
 }
 
