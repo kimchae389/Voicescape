@@ -11,7 +11,7 @@ function setup() {
         facePosition.x + 60,
         facePosition.y + 8
   );
-  
+
   systems.push(new ParticleSystem(mouthPosition));
 }
 
@@ -114,7 +114,7 @@ function drawGuide() {
     textSize(13);
 
     text(
-        "얼굴을 클릭하거나 드래그해 보세요",
+        "얼굴을 클릭해보세요",
         width / 2,
         height - 18
     );
