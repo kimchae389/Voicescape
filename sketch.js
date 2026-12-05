@@ -1,7 +1,7 @@
-let system;
+let systems = [];
 let facePosition;
 let mouthPosition;
-mouthOpen = 0;
+let mouthOpen = 0;
 
 function setup() {
   createCanvas(720, 400);
@@ -64,31 +64,27 @@ function drawFace() {
     fill(255);
 
     beginShape();
-    curveVertex(-65, -115);
-    curveVertex(-65, -115);
-    curveVertex(-20, -125);
-    curveVertex(25, -105);
-    curveVertex(45, -70);
-    curveVertex(48, -42);
-    curveVertex(60, -25);
-    curveVertex(74, -15);
-    curveVertex(59, -7);
-    curveVertex(68, 1);
-    curveVertex(55, 9);
-    curveVertex(61, 17);
-    curveVertex(47, 28);
-    curveVertex(43, 55);
-    curveVertex(25, 82);
-    curveVertex(-12, 100);
-    curveVertex(-55, 88);
-    curveVertex(-72, 35);
-    curveVertex(-72, -55);
-    curveVertex(-65, -115);
-    curveVertex(-65, -115);
+    vertex(-65, -110);
+    vertex(-25, -125);
+    vertex(20, -110);
+    vertex(45, -75);
+    vertex(50, -40);
+    vertex(65, -20);
+    vertex(80, -10);
+    vertex(65, 0);
+    vertex(75, 10);
+    vertex(60, 20);
+    vertex(50, 45);
+    vertex(35, 75);
+    vertex(0, 95);
+    vertex(-55, 85);
+    vertex(-75, 30);
+    vertex(-75, -60);
     endShape(CLOSE);
 
+
     fill(0);
-    ellipse(55, 9, 5 + mouthOpen * 17, 3 + mouthOpen * 13);
+    ellipse(65, 10, 5 + mouthOpen * 17, 3 + mouthOpen * 13);
 
     pop();
 }
@@ -100,4 +96,3 @@ function drawGuide() {
     textSize(13);
     text("얼굴을 클릭하거나 드래그해 보세요", width / 2, height - 18);
 }
-

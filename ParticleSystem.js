@@ -4,7 +4,7 @@ class ParticleSystem {
         this.particles = [];
     }
 
-    addParticle() {
+    addParticle(direction) {
         this.particles.push(new Particle(this.origin, direction));
     }
 
